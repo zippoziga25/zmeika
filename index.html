@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Змійка (Snake)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Змійка 🐍</h1>
+
+        <div class="stats">
+            <p>🍎 Рахунок: <span id="score">0</span></p>
+            <p>🏆 Найкращий: <span id="best-score">0</span></p>
+        </div>
+
+        <div id="game-board">
+        </div>
+        
+        <button id="reset-button">Нова гра</button>
+        <button id="transfer-button">Перенести рекорд</button>
+    </div>
+
+    <div id="config-panel" class="modal">
+        <div class="modal-content">
+            <span class="close-button" data-modal="config-panel">&times;</span>
+            <h2> Налаштуванняs</h2>
+            <p>Встановіть значення :</p>
+            <input type="number" id="input-result" min="0" placeholder="Наприклад, 50">
+            <button id="update-save-button">Оновити</button>
+            <p class="note">Увага:</p>
+        </div>
+    </div>
+
+    <div id="transfer-panel" class="modal">
+        <div class="modal-content">
+            <span class="close-button" data-modal="transfer-panel">&times;</span>
+            <h2>🔄 Перенесення рекорду</h2>
+            
+            <h3>Експорт (для іншого пристрою)</h3>
+            <p>Скопіюйте код:</p>
+            <textarea id="export-code" readonly rows="3"></textarea>
+            <button id="generate-code-button">Згенерувати код</button>
+
+            <hr>
+
+            <h3>Імпорт (з іншого пристрою)</h3>
+            <p>Вставте отриманий код:</p>
+            <textarea id="import-code" rows="3"></textarea>
+            <button id="import-button">Завантажити рекорд</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

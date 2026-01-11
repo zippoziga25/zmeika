@@ -1,0 +1,142 @@
+мbody {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    background-color: #333;
+    color: #eee;
+    padding-top: 20px;
+}
+
+.container {
+    text-align: center;
+    background-color: #444;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    color: #76ff03; /* Зелений колір для Змійки */
+    cursor: pointer;
+    user-select: none;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+    font-size: 1.2em;
+    padding: 5px;
+    background-color: #3a3a3a;
+    border-radius: 5px;
+}
+
+/* Ігрове поле */
+#game-board {
+    display: grid;
+    /* 15x15 сітка */
+    grid-template-columns: repeat(15, 20px);
+    grid-template-rows: repeat(15, 20px);
+    border: 5px solid #000;
+    margin: 20px auto;
+    background-color: #000;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.8);
+    width: 300px; /* 15 * 20px */
+    height: 300px;
+}
+
+/* Клітинки сітки (порожні) */
+.cell {
+    background-color: #111;
+    border: 1px solid #000;
+}
+
+/* Частини змійки */
+.snake {
+    background-color: #76ff03; /* Яскраво-зелений */
+    border-radius: 2px;
+}
+
+/* Голова змійки */
+.snake-head {
+    background-color: #00e676; /* Світліше */
+    border-radius: 50%;
+}
+
+/* Їжа */
+.food {
+    background-color: #ff1744; /* Червоне яблуко */
+    border-radius: 50%;
+    transform: scale(0.8);
+}
+
+
+/* МОДАЛЬНІ ВІКНА ТА КНОПКИ */
+
+.modal {
+    display: none; 
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.7);
+}
+
+.modal-content {
+    background-color: #555;
+    margin: 5% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    text-align: left;
+}
+
+.close-button {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close-button:hover,
+.close-button:focus {
+    color: #fff;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-right: 10px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    resize: vertical;
+}
+
+hr {
+    border-color: #777;
+    margin: 15px 0;
+}
